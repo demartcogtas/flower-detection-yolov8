@@ -3,8 +3,7 @@
 # Flower Detection with YOLOv8
 CSC 126 Final Project
 
-Group members: Demart D. Cogtas
-               Eleanore Barata
+Group members: Demart D. Cogtas, Eleanore Barata
 
 Dataset: Flowers by prathyush (Roboflow Universe), CC BY 4.0
 https://universe.roboflow.com/prathyush/flowers-m5kiq
@@ -18,6 +17,6 @@ Files:
 - flower_detection.ipynb: training, evaluation and inference
 - flower_detection.py: the same code as a Python script
 
-Video: [YouTube link]
+Video: https://youtu.be/w6e2qRnqnSU?si=CSe_85u9uul68aze
 
 Note: replace YOUR_API_KEY with your own Roboflow API key to run the notebook.
